@@ -1,0 +1,164 @@
+*{
+
+    margin: 0;
+
+    padding: 0;
+}
+
+#parent{
+
+    height: 50px;
+
+    background-color: black;
+
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: start;
+
+    justify-content: space-between;
+}
+
+.navbar{
+
+    color: white;
+
+    text-decoration: none;
+
+    padding-right: 330px;
+
+    font-size: 28px;
+
+    
+}
+
+#amazon{
+
+    color: yellow;
+
+    font-weight: bolder;
+}
+
+#Account{
+
+    font-weight: bolder;
+}
+
+#Contact_us{
+
+    font-weight: bolder;
+}
+
+#input_box{
+
+       
+    height: 48px;
+
+    width: 250px;
+
+    font-size: 30px;
+
+    padding-right: 295px;
+
+}
+
+#search{
+
+    font-weight: bolder;
+}
+
+
+/* yha se humne screen pr space kr liye height liya hain */
+
+#space_on_screen{
+
+    height: 760px;
+} 
+
+
+/* yha se hum photos add krna suru karenge */
+
+.photos{
+
+    height: 350px;
+
+    width: 23%;
+
+    margin-top: 30px;
+
+    margin-right: 2%;
+
+    border: 3px solid #cbd5e1;
+
+    display: inline-block;
+
+    background-color: #f0f7ff;
+
+    border-radius: 10px;
+
+   box-sizing: border-box;
+
+   vertical-align: top;
+
+   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.photos:hover{
+
+    border-color: #60a5fa;
+
+    box-shadow: 0 6px 16px rgba(59, 130, 246, 0.14);
+}
+
+.last_photo{
+
+    height: 350px;
+
+    width: 23%;
+
+    border: 3px solid  #cbd5e1;
+
+    display: inline-block;
+
+    background-color: #f0f7ff;
+
+    border-radius: 10px;
+
+   box-sizing: border-box;
+
+   vertical-align: top;
+
+   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+   margin-top: 30px;
+}
+
+.last_photo:hover{
+
+     border-color: #60a5fa;
+
+    box-shadow: 0 6px 16px rgba(59, 130, 246, 0.14);
+
+}
+
+
+footer{
+
+  
+    background-color: black;
+    color: white;
+    text-align: center;
+
+    line-height: 38px;
+
+    font-size: 25px;
+}
+
+/* body ke piche se background color yha se hain */
+
+body{
+
+    background-color: #e8f1fb;
+
+}
